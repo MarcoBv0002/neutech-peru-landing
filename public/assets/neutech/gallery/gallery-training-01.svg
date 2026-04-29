@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
+  <title id="title">Placeholder galeria capacitaciones NEUTECH</title>
+  <desc id="desc">Imagen temporal para galeria de capacitaciones</desc>
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#090909"/>
+      <stop offset=".5" stop-color="#173050"/>
+      <stop offset="1" stop-color="#046bd2"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#g)"/>
+  <g fill="none" stroke="#ffffff" stroke-opacity=".3" stroke-width="3">
+    <rect x="145" y="140" width="910" height="520" rx="22"/>
+    <path d="M245 255h320M245 325h455M245 395h285M245 465h390"/>
+    <circle cx="860" cy="350" r="82"/>
+    <path d="M860 266v168M776 350h168"/>
+  </g>
+  <text x="145" y="725" fill="#ffffff" font-family="Arial, sans-serif" font-size="52" font-weight="700">Capacitaciones</text>
+  <text x="145" y="766" fill="#c5d3e3" font-family="Arial, sans-serif" font-size="27">Asset pendiente de reemplazo</text>
+</svg>
